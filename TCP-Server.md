@@ -27,7 +27,7 @@ Output Data | Received message from the client, always in string format.
 🔹 A client device (e.g., another application or hardware) connects to <code inline="">localhost:8080</code> and sends data.<br>
 🔹 The received data is output as a <strong>string</strong> (e.g., <code inline="">"45.67"</code>).<br>
 🔹 Use the <strong>Universal Converter</strong> node to change it into a float or integer if needed.</p>
-<img src="https://github.com/user-attachments/assets/c5d66ff8-9001-42bc-b8ba-412dda58faf4" width="75%">
+<img src="https://github.com/user-attachments/assets/c5d66ff8-9001-42bc-b8ba-412dda58faf4" width="100%">
 <hr>
 
 <h3><strong>Example Diagram</strong></h3>
