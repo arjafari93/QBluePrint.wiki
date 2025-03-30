@@ -65,6 +65,7 @@ Error Message | Displays syntax errors or incorrect function behavior.
 <hr>
 <h3><strong>Example Usage</strong></h3>
 <img src="https://github.com/user-attachments/assets/247cc497-e7ac-4f01-86c8-5455da757573" width="100%">
+<img src="https://github.com/user-attachments/assets/9da3155c-a6b8-413d-958a-e36f5013ea5f" width="400">
 <p>🔹 <strong>Example 1: Mathematical Operations</strong></p>
 <pre><code class="language-js">function functionBlock(in0, in1, in2) {
     var addition = parseInt(in0) + parseFloat(in1);
