@@ -96,7 +96,7 @@ This example demonstrates how the Delay Box works in a simple scenario:
 <p>💡 The <strong>queue size output</strong> updates immediately, but <strong>data remains queued</strong> until the delay expires.<br>
 💡 The <strong>Delay Box</strong> is an <strong>asynchronous node</strong>, making it useful for recursion and loops.<br>
 💡 Prevents <strong>stack overflows</strong> in <strong>deep recursive loops</strong> by controlling execution timing.<br>
-💡 <strong>Delay values can be set dynamically</strong> or manually via right-click options.</p>
+💡 <strong>Delay values can be set dynamically</strong> or manually via right-click options.<br>
 💡 <strong>You Can Set the delay value to 0</strong> and send the value on the next iteration of the main event loop.</p>
 <hr>
 </body></html><!--EndFragment-->
